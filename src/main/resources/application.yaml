@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: github-app
+
+github:
+  app:
+    id: ${GITHUB_APP_ID}
+    private-key-path: ${GITHUB_PRIVATE_KEY_PATH}
+    webhook-secret: ${GITHUB_WEBHOOK_SECRET}
+
+openai:
+  api:
+    key: ${OPENAI_API_KEY}
+    model: gpt-5.1-codex-mini
+    base-url: https://xcode.best/v1
